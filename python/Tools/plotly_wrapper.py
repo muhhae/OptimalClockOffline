@@ -1,4 +1,5 @@
 import plotly.express as px
+import plotly.io as pio
 import plotly.graph_objs as go
 import pandas as pd
 
@@ -6,12 +7,12 @@ import pandas as pd
 def Scatter(df: pd.DataFrame, **kwargs) -> go.Figure:
     fig = px.scatter(df, **kwargs)
     fig.update_layout(
-        font=dict(size=14),
+        font=dict(size=20),
         height=800,
         width=1000,
     )
     fig.update_traces(
-        marker_size=12,
+        marker_size=16,
         marker_line=dict(width=2),
         selector=dict(mode="markers"),
     )
